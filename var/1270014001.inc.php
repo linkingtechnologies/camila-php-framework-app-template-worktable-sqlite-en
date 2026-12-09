@@ -46,6 +46,12 @@ if ($_ENV["DATABASE_URL"] != '') {
 
 define('CAMILA_MFA_ENABLED', false);
 
+define('CAMILA_AUTH_TOKEN_HASHING', true);
+
+define('CAMILA_LOGIN_AUDIT', true);
+define('CAMILA_LOGIN_AUDIT_DAYS', 180);
+
+
 define('CAMILA_CLI_REMOTE_KEY' , 'TEMP_CHANGE_ME_XNQv0mSsPC344QWOaMzs4BGtFrsbHeRb');
 
 define('CAMILA_APPLICATION_NAME', 'Worktable - Name');
