@@ -44,6 +44,8 @@ if ($_ENV["DATABASE_URL"] != '') {
 	define('CAMILA_AUTH_DSN', "sqlite3://$dbpath");
 }
 
+define('CAMILA_API_DB_ADODB', false);
+
 define('CAMILA_MFA_ENABLED', false);
 
 define('CAMILA_AUTH_TOKEN_HASHING', true);
